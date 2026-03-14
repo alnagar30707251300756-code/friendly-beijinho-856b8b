@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نموذج تسجيل</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <form name="contact" method="POST" data-netlify="true">
+    <h2>ادخل بياناتك</h2>
+    <input type="text" name="name" placeholder="الاسم" required>
+    <input type="tel" name="phone" placeholder="رقم الموبايل" required>
+    <button type="submit">إرسال</button>
+  </form>
+</body>
+</html>
